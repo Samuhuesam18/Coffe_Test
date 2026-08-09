@@ -1,0 +1,163 @@
+
+#catalogo {
+    width: 100%;
+    padding: 50px 5%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 250px);
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+/* Cards dos cafés */
+
+.card {
+    width: 250px;
+    padding: 20px;
+
+    background-color: #FFF8F0;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Imagens */
+
+.card img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 15px;
+
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Nome do café */
+
+.card h2 {
+    margin-bottom: 10px;
+
+    color: #5D4037;
+    font-size: 24px;
+}
+
+/* Descrição */
+
+.card p {
+    margin-bottom: 20px;
+
+    color: #6D4C41;
+    font-size: 16px;
+    line-height: 1.5;
+
+    flex-grow: 1;
+}
+
+/* Mantém os botões alinhados embaixo */
+
+.card .butao {
+    margin-top: auto;
+}
+
+/* Links colocados dentro dos cards ou botões */
+
+.card a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1024px) {
+    #catalogo {
+        grid-template-columns: repeat(2, 240px);
+        padding: 40px 25px;
+        gap: 22px;
+    }
+
+    .card {
+        width: 240px;
+    }
+
+    .card img {
+        width: 195px;
+        height: 195px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+}
+
+/* ==============================
+   TABLET MENOR
+============================== */
+
+@media (max-width: 600px) {
+    #catalogo {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 340px;
+        justify-self: center;
+    }
+
+    .card img {
+        width: 100%;
+        height: 230px;
+    }
+}
+
+/* ==============================
+   COMPUTADORES GRANDES
+============================== */
+
+@media (min-width: 1440px) {
+    #catalogo {
+        grid-template-columns: repeat(4, 280px);
+        gap: 35px;
+        padding: 65px 6%;
+    }
+
+    .card {
+        width: 280px;
+    }
+
+    .card img {
+        width: 235px;
+        height: 235px;
+    }
+
+    .card h2 {
+        font-size: 26px;
+    }
+
+    .card p {
+        font-size: 17px;
+    }
+}

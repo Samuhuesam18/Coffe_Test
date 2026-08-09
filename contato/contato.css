@@ -1,0 +1,379 @@
+
+body {
+    background-color: #F5E6D3;
+}
+
+/* Mantém a navbar acima do conteúdo */
+.tipos {
+    position: relative;
+    z-index: 10;
+}
+
+/* Link ativo */
+.links .ativo {
+    color: #E8B56A;
+    border-bottom: 2px solid #E8B56A;
+    padding-bottom: 7px;
+}
+
+/* ==============================
+   SEÇÃO PRINCIPAL
+============================== */
+
+.contato-principal {
+    min-height: calc(100vh - 80px);
+    padding: 60px 7%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(255, 248, 240, 0.97) 0%,
+            rgba(255, 248, 240, 0.92) 42%,
+            rgba(50, 25, 12, 0.25) 65%,
+            rgba(35, 18, 9, 0.15) 100%
+        ),
+        url("./cafeteria.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: grid;
+    grid-template-columns: minmax(300px, 480px) minmax(400px, 600px);
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* ==============================
+   INFORMAÇÕES
+============================== */
+
+.informacoes {
+    width: 100%;
+}
+
+.informacoes h1 {
+    margin-bottom: 18px;
+
+    color: #3E2518;
+    font-family: Georgia, serif;
+    font-size: 58px;
+    line-height: 1.1;
+}
+
+.descricao {
+    max-width: 430px;
+    margin-bottom: 35px;
+
+    color: #4E342E;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Linha decorativa */
+
+.linha-decoracao {
+    width: 270px;
+    margin-bottom: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.linha-decoracao span {
+    width: 95px;
+    height: 1px;
+
+    background-color: #B98452;
+}
+
+.grao {
+    color: #9A6037;
+    font-size: 20px;
+}
+
+/* Lista de informações */
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icone {
+    width: 48px;
+    height: 48px;
+
+    background-color: #5A321B;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+    font-size: 21px;
+}
+
+.item h3 {
+    margin-bottom: 3px;
+
+    color: #3E2518;
+    font-size: 17px;
+}
+
+.item p {
+    color: #50382B;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+/* ==============================
+   FORMULÁRIO
+============================== */
+
+.formulario {
+    width: 100%;
+}
+
+.formulario form {
+    width: 100%;
+    padding: 32px;
+
+    background-color: rgba(255, 248, 240, 0.96);
+
+    border: 1px solid rgba(111, 78, 55, 0.18);
+    border-radius: 24px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.campo {
+    margin-bottom: 22px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 8px;
+
+    color: #4E342E;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+
+    background-color: #FFF9F2;
+    color: #4E342E;
+
+    border: 1px solid #D9C7B8;
+    border-radius: 9px;
+
+    outline: none;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+
+    transition:
+        border-color 0.3s,
+        box-shadow 0.3s;
+}
+
+.campo input {
+    height: 52px;
+    padding: 0 15px;
+}
+
+.campo textarea {
+    min-height: 180px;
+    padding: 15px;
+
+    resize: vertical;
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #8C7A6F;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #8B5E3C;
+    box-shadow: 0 0 0 3px rgba(139, 94, 60, 0.15);
+}
+
+/* Botão */
+
+.botao-enviar {
+    width: 100%;
+    min-height: 58px;
+
+    background-color: #6F3E1E;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    transition:
+        background-color 0.3s,
+        transform 0.3s,
+        box-shadow 0.3s;
+}
+
+.botao-enviar:hover {
+    background-color: #8B5E3C;
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+/* ==============================
+   LOCALIZAÇÃO
+============================== */
+
+.localizacao {
+    width: 86%;
+    margin: 40px auto;
+    padding: 20px;
+
+    background-color: #FFF8F0;
+    border-radius: 24px;
+
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.texto-localizacao {
+    padding: 20px;
+}
+
+.texto-localizacao h2 {
+    margin-bottom: 15px;
+
+    color: #3E2518;
+    font-family: Georgia, serif;
+    font-size: 35px;
+}
+
+.texto-localizacao p {
+    color: #50382B;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.mapa {
+    min-height: 280px;
+    overflow: hidden;
+
+    border-radius: 18px;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+
+    border: none;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1000px) {
+    .contato-principal {
+        padding: 50px 5%;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .informacoes h1 {
+        font-size: 46px;
+    }
+
+    .linha {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .localizacao {
+        width: 90%;
+        grid-template-columns: 260px 1fr;
+    }
+}
+
+/* ==============================
+   TELAS MENORES
+============================== */
+
+@media (max-width: 800px) {
+    .contato-principal {
+        grid-template-columns: 1fr;
+        padding: 45px 25px;
+
+        background-image:
+            linear-gradient(
+                rgba(255, 248, 240, 0.94),
+                rgba(255, 248, 240, 0.94)
+            ),
+            url("./cafeteria.jpg");
+    }
+
+    .informacoes h1 {
+        text-align: center;
+        font-size: 42px;
+    }
+
+    .descricao {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .linha-decoracao {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .formulario {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .localizacao {
+        width: calc(100% - 40px);
+        grid-template-columns: 1fr;
+    }
+
+    .texto-localizacao {
+        text-align: center;
+    }
+}
